@@ -68,7 +68,7 @@ Me_HIDDEN_END -->
 <p><a href="https://github.com/Nova-chen151/Onsite_rule_driven_model"><img src="https://img.shields.io/badge/Code-Rule--driven%20Baseline-181717?style=flat-square&logo=github&logoColor=white" /></a>&nbsp;
   <a href="https://github.com/Nova-chen151/Onsite_Ego_Testing"><img src="https://img.shields.io/badge/Code-Scenario%20Testing-181717?style=flat-square&logo=github&logoColor=white" /></a>&nbsp;
   <a href="https://www.onsite.com.cn/#/dist/rankingList3"><img src="https://img.shields.io/badge/Leaderboard-OnSite%202025-2563EB?style=flat-square&logo=codeforces&logoColor=white" /></a>&nbsp;
-  <a href="https://kns.cnki.net/kcms2/article/abstract?v=u5lPRpBnoljBoJvBrTdFyG0TmVUzaFi_XDHZapG10L4RSIYn1LeugYBtX-2lO4p4qpCRmMm-8gS3dGu9HtfrxTnmgldY3d1etMNULTG2ln0CW3QoDaHBBRPSYx7m5ZXigbA0pA-LFElDEgyu4mwc95IEN7CXTdEb0OMUTgdCwYLypvjKNVGH3NmKpi-77T7aoVLtTf6ralQ&uniplatform=NZKPT&captchaId=7ce3e3c0-49f8-4a23-aca5-cc369bf95704"><img src="https://img.shields.io/badge/Paper-CNKI-3B82F6?style=flat-square&logo=googlescholar&logoColor=white" /></a>&nbsp;
+  <a href="https://zgglxb.chd.edu.cn/EN/10.19721/j.cnki.1001-7372.2026.11.008"><img src="https://img.shields.io/badge/Paper-CNKI-3B82F6?style=flat-square&logo=googlescholar&logoColor=white" /></a>&nbsp;
   <a href="https://www.onsite.com.cn/#/dist/rules3"><img src="https://img.shields.io/badge/News-OnSite%202025-16A34A?style=flat-square&logo=rss&logoColor=white" /></a>
 
 </p>
