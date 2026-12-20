@@ -14,12 +14,10 @@
 
 <!-- ==================== About ==================== -->
 
-# Yuhang Chen (NOVAICHEN)
+<div align="center"><a href="https://github.com/Nova-chen151"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>&nbsp;<a href="mailto:2512164@tongji.edu.cn"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;<a href="https://scholar.google.com/citations?user=npQoBZUAAAAJ&hl=zh-CN"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" /></a>&nbsp;<a href="https://tops.tongji.edu.cn/"><img src="https://img.shields.io/badge/Tongji-TOPS-7C3AED?style=for-the-badge&logo=academia&logoColor=white" /></a>&nbsp;<a href="https://nova-chen151.github.io/"><img src="https://img.shields.io/badge/Homepage-2563EB?style=for-the-badge&logo=aboutdotme&logoColor=white" /></a>&nbsp;<a href="https://github.com/Nova-chen151?tab=followers"><img src="https://img.shields.io/github/followers/Nova-chen151?label=Followers&style=for-the-badge&color=6366F1&logo=github&logoColor=white" /></a></div>
 
-[![Homepage](https://img.shields.io/badge/Homepage-174B78?style=flat-square&logo=googlechrome&logoColor=white)](https://nova-chen151.github.io/)
-  [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=npQoBZUAAAAJ&hl=zh-CN)
-  [![TOPS](https://img.shields.io/badge/TOPS%20Group-7C3AED?style=flat-square&logo=academia&logoColor=white)](https://tops.tongji.edu.cn/)
-  [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:2512164@tongji.edu.cn)
+## About Me
+
 - 🔭 Second-year Ph.D. student in the [TOPS Research Group](https://tops.tongji.edu.cn/) at [Tongji University](https://en.tongji.edu.cn/), advised by [Prof. Jie Sun](https://tops.tongji.edu.cn/info/1031/1921.htm).
 - 🔍 Research focuses on **Autonomous Driving**, **Multi-Agent Traffic Simulation**, and **Closed-Loop Policy Testing**.
 - 🌐 Full publications, live demos & CV: **[nova-chen151.github.io](https://nova-chen151.github.io/)**.
