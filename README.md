@@ -27,10 +27,10 @@
 
 ## Selected Publications
 
-* **`ICLR 2027`** *[Beyond Visual Realism: Benchmarking Generated Driving Scenarios as Policy Tests](https://nova-chen151.github.io/DriveAudit/)*<br/>
-* **`AAAI 2026`** *[Transferring Causal Driving Patterns for Generalizable Traffic Simulation with Diffusion-Based Distillation](https://ojs.aaai.org/index.php/AAAI/article/view/36970)*<br/>
-* **`Under Review`** *[From Realistic to Adversarial: Diverse Traffic Scenario Generation for End-to-End Autonomous Driving Testing](https://nova-chen151.github.io/VAST-Sim/)*<br/>
-* **`Under Review`** *[TrajBridge: Future-Constrained Conditional Flow Bridge for Multi-Agent Trajectory Reconstruction in Dense Traffic](https://github.com/Nova-chen151/TrajBridge)*<br/>
+* **`ICLR 2027`** *[Beyond Visual Realism: Benchmarking Generated Driving Scenarios as Policy Tests](https://nova-chen151.github.io/DriveAudit/)*
+* **`AAAI 2026`** *[Transferring Causal Driving Patterns for Generalizable Traffic Simulation with Diffusion-Based Distillation](https://nova-chen151.github.io/simCDPT.github.io/)*
+* **`Under Review`** *[From Realistic to Adversarial: Diverse Traffic Scenario Generation for End-to-End Autonomous Driving Testing](https://nova-chen151.github.io/VAST-Sim/)*
+* **`Under Review`** *[TrajBridge: Future-Constrained Conditional Flow Bridge for Multi-Agent Trajectory Reconstruction in Dense Traffic](https://github.com/Nova-chen151/TrajBridge)*
 
 <!-- ==================== Projects & Benchmarks ==================== -->
 
