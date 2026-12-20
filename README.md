@@ -7,95 +7,58 @@
     alt="NOVAICHEN"
   />
   <br/>
-  <a href="https://github.com/Nova-chen151"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=26&duration=2800&pause=1200&color=6C7BFF&center=true&vCenter=true&width=900&height=34&lines=Autonomous+Driving+%C2%B7+Policy+Testing;Traffic+Simulation+%C2%B7+Multi+Agents+Simulation;Generative+Model+%C2%B7+Scenario+Generation" alt="Typing SVG" /></a>
+  <a href="https://nova-chen151.github.io/"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=24&duration=2800&pause=1200&color=6C7BFF&center=true&vCenter=true&width=900&height=34&lines=Autonomous+Driving+%C2%B7+Policy+Testing;Traffic+Simulation+%C2%B7+Multi-Agent+Simulation;Generative+Models+%C2%B7+Scenario+Generation" alt="Typing SVG" /></a>
 </div>
 
 <br/>
 
-<!-- ==================== Badges ==================== -->
+<!-- ==================== About ==================== -->
 
-<div align="center"><a href="https://github.com/Nova-chen151"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>&nbsp;<a href="mailto:2512164@tongji.edu.cn"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;<a href="https://scholar.google.com/citations?user=npQoBZUAAAAJ&hl=zh-CN"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" /></a>&nbsp;<a href="https://tops.tongji.edu.cn/"><img src="https://img.shields.io/badge/Tongji-TOPS-7C3AED?style=for-the-badge&logo=academia&logoColor=white" /></a>&nbsp;<a href="https://tops.tongji.edu.cn/info/1204/2565.htm"><img src="https://img.shields.io/badge/Homepage-2563EB?style=for-the-badge&logo=aboutdotme&logoColor=white" /></a>&nbsp;<a href="https://github.com/Nova-chen151?tab=followers"><img src="https://img.shields.io/github/followers/Nova-chen151?label=Followers&style=for-the-badge&color=6366F1&logo=github&logoColor=white" /></a></div>
+# Yuhang Chen (NOVAICHEN)
 
-<!-- Me_HIDDEN_START
-## 👋 About Me
+- [![Homepage](https://img.shields.io/badge/Homepage-174B78?style=flat-square&logo=googlechrome&logoColor=white)](https://nova-chen151.github.io/)
+  [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=npQoBZUAAAAJ&hl=zh-CN)
+  [![TOPS](https://img.shields.io/badge/TOPS%20Group-7C3AED?style=flat-square&logo=academia&logoColor=white)](https://tops.tongji.edu.cn/)
+  [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:2512164@tongji.edu.cn)
+- 🔭 Second-year Ph.D. student in the [TOPS Research Group](https://tops.tongji.edu.cn/) at [Tongji University](https://en.tongji.edu.cn/), advised by [Prof. Jie Sun](https://tops.tongji.edu.cn/info/1031/1921.htm).
+- 🔍 Research focuses on **Autonomous Driving Scenario Generation**, **Multi-Agent Traffic Simulation**, and **Closed-Loop Policy Testing**.
+- 🌐 Full publications, live demos & CV: **[nova-chen151.github.io](https://nova-chen151.github.io/)**.
+- 📧 Open to collaboration and discussion — feel free to reach out at `2512164@tongji.edu.cn`.
 
-你好，我目前在 **同济大学交通运输工程学院 TOPS 交通运行与仿真课题组** 开展研究。我的研究关注 **自动驾驶场景生成、多智能体行为仿真与闭环仿真测试**，希望让真实驾驶数据与生成模型共同服务于驾驶策略的训练、测试和改进。
+<!-- ==================== Selected Publications ==================== -->
 
----
-Me_HIDDEN_END -->
+## Selected Publications
 
-## 📝 Selected Publications
+* **`ICLR 2027`** *[Beyond Visual Realism: Benchmarking Generated Driving Scenarios as Policy Tests](https://nova-chen151.github.io/DriveAudit/)*<br/>
+  <a href="https://github.com/Nova-chen151/DriveAudit"><img height="18" src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+  <a href="https://nova-chen151.github.io/DriveAudit/"><img height="18" src="https://img.shields.io/badge/Page-174B78?style=flat-square&logo=googlechrome&logoColor=white" alt="Project Page" /></a>
+  <a href="https://nova-chen151.github.io/Onsite3DSG-Benchmark.github.io/#leaderboard"><img height="18" src="https://img.shields.io/badge/Leaderboard-2563EB?style=flat-square&logo=codeforces&logoColor=white" alt="Leaderboard" /></a>
 
-**[AAAI 2026]** **[Transferring Causal Driving Patterns for Generalizable Traffic Simulation with Diffusion-Based Distillation](https://ojs.aaai.org/index.php/AAAI/article/view/36970)**  
+* **`AAAI 2026`** *[Transferring Causal Driving Patterns for Generalizable Traffic Simulation with Diffusion-Based Distillation](https://ojs.aaai.org/index.php/AAAI/article/view/36970)*<br/>
+  <a href="https://ojs.aaai.org/index.php/AAAI/article/view/36970"><img height="18" src="https://img.shields.io/badge/Paper-3B82F6?style=flat-square&logo=googlescholar&logoColor=white" alt="Paper" /></a>
+  <a href="https://github.com/Nova-chen151/SIM-CDPT"><img height="18" src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+  <a href="https://nova-chen151.github.io/simCDPT.github.io/"><img height="18" src="https://img.shields.io/badge/Page-174B78?style=flat-square&logo=googlechrome&logoColor=white" alt="Project Page" /></a>
 
-<p><a href="https://ojs.aaai.org/index.php/AAAI/article/view/36970"><img src="https://img.shields.io/badge/Paper-AAAI%202026-3B82F6?style=flat-square&logo=googlescholar&logoColor=white" /></a>&nbsp;
-  <a href="https://github.com/Nova-chen151/SIM-CDPT"><img src="https://img.shields.io/badge/Code-SIM--CDPT-181717?style=flat-square&logo=github&logoColor=white" /></a>&nbsp;
-  <a href="https://nova-chen151.github.io/simCDPT.github.io/"><img src="https://img.shields.io/badge/Project%20Page-CDPT-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" /></a>&nbsp;
-  <a href="https://mp.weixin.qq.com/s/TC0tdljXHj89xaVsvFQ4yA"><img src="https://img.shields.io/badge/News-SIM%20CDPT-16A34A?style=flat-square&logo=rss&logoColor=white" /></a>&nbsp;
-  <a href="https://tops.tongji.edu.cn/info/1225/2649.htm"><img src="https://img.shields.io/badge/News-AAAI%20Conference-16A34A?style=flat-square&logo=rss&logoColor=white" /></a>
-</p>
+* **`Under Review`** *[From Realistic to Adversarial: Diverse Traffic Scenario Generation for End-to-End Autonomous Driving Testing](https://nova-chen151.github.io/VAST-Sim/)*<br/>
+  <a href="https://github.com/Nova-chen151/VAST-Sim"><img height="18" src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+  <a href="https://nova-chen151.github.io/VAST-Sim/"><img height="18" src="https://img.shields.io/badge/Page-174B78?style=flat-square&logo=googlechrome&logoColor=white" alt="Project Page" /></a>
 
-**[ICLR 2027]** **[Beyond Visual Realism: Benchmarking Generated Driving Scenarios as Policy Tests](https://nova-chen151.github.io/DriveAudit/)**
+* **`Under Review`** *[TrajBridge: Future-Constrained Conditional Flow Bridge for Multi-Agent Trajectory Reconstruction in Dense Traffic](https://github.com/Nova-chen151/TrajBridge)*<br/>
+  <a href="https://github.com/Nova-chen151/TrajBridge"><img height="18" src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
 
-<p><a href="https://github.com/Nova-chen151/DriveAudit"><img src="https://img.shields.io/badge/Code-DriveAudit-181717?style=flat-square&logo=github&logoColor=white" alt="DriveAudit code" /></a>&nbsp;
-  <a href="https://nova-chen151.github.io/DriveAudit/"><img src="https://img.shields.io/badge/Project%20Page-DriveAudit-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="DriveAudit project page" /></a>&nbsp;
-  <a href="https://nova-chen151.github.io/Onsite3DSG-Benchmark.github.io/#leaderboard"><img src="https://img.shields.io/badge/Leaderboard-DriveAudit-2563EB?style=flat-square&logo=codeforces&logoColor=white" alt="DriveAudit leaderboard" /></a></p>
+> See all 11 publications & 3 patents on **[nova-chen151.github.io/#/publications](https://nova-chen151.github.io/#/publications)**.
 
-**[Under Review]** **[From Realistic to Adversarial: Diverse Traffic Scenario Generation for End-to-End Autonomous Driving Testing](https://nova-chen151.github.io/VAST-Sim/)**
+<!-- ==================== Projects & Benchmarks ==================== -->
 
-<p><a href="https://github.com/Nova-chen151/VAST-Sim"><img src="https://img.shields.io/badge/Code-VAST--Sim-181717?style=flat-square&logo=github&logoColor=white" alt="VAST-Sim code" /></a>&nbsp;
-  <a href="https://nova-chen151.github.io/VAST-Sim/"><img src="https://img.shields.io/badge/Project%20Page-VAST--Sim-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="VAST-Sim project page" /></a></p>
+## Open-Source & Benchmarks
 
----
+* 🔥 *[PaperASTRA](https://github.com/Nova-chen151/PaperASTRA)* — Turn research papers into 1080p narrated scientific videos with source-linked claims.
+* 🏁 *[OnSite Autonomous Driving Challenges (2025–2027)](https://nova-chen151.github.io/#/projects)* — Official baselines, evaluation suites & leaderboards ([3D Benchmark](https://nova-chen151.github.io/Onsite3DSG-Benchmark.github.io/) · [UT2SG](https://github.com/Nova-chen151/Onsite_Data-driven_Baseline) · [VP-AutoTest](https://github.com/Nova-chen151/VP-AutoTest-BV-Controller)).
+* 📚 *[Tongji LaTeX Templates](https://github.com/Nova-chen151/Tongji-report-latex)* — Reusable academic templates for [Course Reports](https://github.com/Nova-chen151/Tongji-report-latex) & [Journal Cover Letters](https://github.com/Nova-chen151/Tongji-cover_letter-latex).
 
+<!-- ==================== Contribution Snake & Footer ==================== -->
 
-## 🧩 Projects
-
-**🎬 [PaperASTRA](https://github.com/Nova-chen151/PaperASTRA)** — Turn research papers into narrated scientific videos with source-linked claims.
-
-<p><a href="https://github.com/Nova-chen151/PaperASTRA"><img src="https://img.shields.io/badge/Code-PaperASTRA-181717?style=flat-square&logo=github&logoColor=white" alt="PaperASTRA code" /></a>&nbsp;<a href="https://github.com/Nova-chen151/PaperASTRA#watch-paperastra"><img src="https://img.shields.io/badge/Watch-Demo-7C3AED?style=flat-square&logo=youtube&logoColor=white" alt="Watch PaperASTRA demos" /></a></p>
-
-**📚 Templates** — Reusable LaTeX templates for Tongji course reports and journal submission cover letters.
-
-<p><a href="https://github.com/Nova-chen151/Tongji-report-latex"><img src="https://img.shields.io/badge/Code-Tongji%20Report-181717?style=flat-square&logo=github&logoColor=white" alt="Tongji report template" /></a>&nbsp;<a href="https://github.com/Nova-chen151/Tongji-cover_letter-latex"><img src="https://img.shields.io/badge/Code-Tongji%20Cover%20Letter-181717?style=flat-square&logo=github&logoColor=white" alt="Tongji cover letter template" /></a></p>
-
----
-
-## 🛠️ Engineering Evidence
-
-**[Onsite 2025]**  **[第三届 Onsite 场景智能生成赛道 (Onsite Scenario Intelligent Generation Track)](https://www.onsite.com.cn/#/dist/rankingList3)**
-
-<p><a href="https://github.com/Nova-chen151/Onsite_rule_driven_model"><img src="https://img.shields.io/badge/Code-Rule--driven%20Baseline-181717?style=flat-square&logo=github&logoColor=white" /></a>&nbsp;
-  <a href="https://github.com/Nova-chen151/Onsite_Ego_Testing"><img src="https://img.shields.io/badge/Code-Scenario%20Testing-181717?style=flat-square&logo=github&logoColor=white" /></a>&nbsp;
-  <a href="https://www.onsite.com.cn/#/dist/rankingList3"><img src="https://img.shields.io/badge/Leaderboard-OnSite%202025-2563EB?style=flat-square&logo=codeforces&logoColor=white" /></a>&nbsp;
-  <a href="https://zgglxb.chd.edu.cn/EN/10.19721/j.cnki.1001-7372.2026.11.008"><img src="https://img.shields.io/badge/Paper-CNKI-3B82F6?style=flat-square&logo=googlescholar&logoColor=white" /></a>&nbsp;
-  <a href="https://www.onsite.com.cn/#/dist/rules3"><img src="https://img.shields.io/badge/News-OnSite%202025-16A34A?style=flat-square&logo=rss&logoColor=white" /></a>
-
-</p>
-
-**[Onsite 2025]**  **[第三届 Onsite 自动驾驶挑战赛联网联测实车赛 (Onsite Autonomous Vehicle Road Test Competition)](https://www.onsite.com.cn/#/dist/newsDetail?id=netNews&menuId=52&ids=356)**
-<p><a href="https://github.com/Nova-chen151/VP-AutoTest-BV-Controller"><img src="https://img.shields.io/badge/Code-VP%20Testing-181717?style=flat-square&logo=github&logoColor=white" /></a>&nbsp;
-  <a href="https://www.onsite.com.cn/#/dist/costomPage?menuId=288"><img src="https://img.shields.io/badge/Docs-Vehicle%20Debugging-7C3AED?style=flat-square&logo=readthedocs&logoColor=white" alt="实车调试操作说明文档（同济车辆）" /></a>&nbsp;
-  <a href="https://www.onsite.com.cn/#/dist/costomPage?menuId=289"><img src="https://img.shields.io/badge/Docs-%20Controller%20Practice-7C3AED?style=flat-square&logo=readthedocs&logoColor=white" alt="域控线上练习操作说明文档（官方域控）" /></a>&nbsp;
-  <a href="https://www.onsite.com.cn/#/dist/newsDetail?id=netNews&menuId=52&ids=356"><img src="https://img.shields.io/badge/News-OnSite%202025-16A34A?style=flat-square&logo=rss&logoColor=white" /></a>
-</p>
-
-**[Onsite 2026]**  **[第四届 Onsite 训测一体场景生成赛道 (Onsite Unified Train-Test Scenario Generation Track)](https://www.onsite.com.cn/#/dist/costomPage?menuId=307)**
-
-<p><a href="https://github.com/Nova-chen151/Onsite_Data-driven_Baseline"><img src="https://img.shields.io/badge/Code-Data--driven%20Baseline-181717?style=flat-square&logo=github&logoColor=white" /></a>&nbsp;
-  <a href="https://github.com/Nova-chen151/Onsite_UT2SG_Testing"><img src="https://img.shields.io/badge/Code-UT2SG%20Testing-181717?style=flat-square&logo=github&logoColor=white" /></a>&nbsp;
-  <a href="https://www.onsite.com.cn/#/dist/costomPage?menuId=307"><img src="https://img.shields.io/badge/Project%20Page-OnSite%202026-6366F1?style=flat-square&logo=googlechrome&logoColor=white" /></a>&nbsp;
-  <a href="https://www.onsite.com.cn/#/dist/rankingList4"><img src="https://img.shields.io/badge/Leaderboard-OnSite%202026-2563EB?style=flat-square&logo=codeforces&logoColor=white" /></a>&nbsp;
-  <a href="https://www.onsite.com.cn/#/dist/newsDetail?id=netNews&menuId=52&ids=391"><img src="https://img.shields.io/badge/News-OnSite%202026-16A34A?style=flat-square&logo=rss&logoColor=white" /></a>
-</p>
-
-**[Onsite 2027]**  **[第五届 Onsite 三维场景生成赛道 (Onsite 3D Scenario Generation Track)](https://nova-chen151.github.io/Onsite3DSG-Benchmark.github.io/)**
-
-<p><a href="https://nova-chen151.github.io/Onsite3DSG-Benchmark.github.io/#leaderboard"><img src="https://img.shields.io/badge/Leaderboard-OnSite%202027-2563EB?style=flat-square&logo=codeforces&logoColor=white" alt="OnSite 2027 leaderboard" /></a></p>
-
----
-
-## 🐍 Contribution Snake
+<br/>
 
 <div align="center">
   <picture>
