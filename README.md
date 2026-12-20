@@ -16,7 +16,7 @@
 
 # Yuhang Chen (NOVAICHEN)
 
-- [![Homepage](https://img.shields.io/badge/Homepage-174B78?style=flat-square&logo=googlechrome&logoColor=white)](https://nova-chen151.github.io/)
+[![Homepage](https://img.shields.io/badge/Homepage-174B78?style=flat-square&logo=googlechrome&logoColor=white)](https://nova-chen151.github.io/)
   [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=npQoBZUAAAAJ&hl=zh-CN)
   [![TOPS](https://img.shields.io/badge/TOPS%20Group-7C3AED?style=flat-square&logo=academia&logoColor=white)](https://tops.tongji.edu.cn/)
   [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:2512164@tongji.edu.cn)
