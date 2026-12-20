@@ -21,7 +21,7 @@
   [![TOPS](https://img.shields.io/badge/TOPS%20Group-7C3AED?style=flat-square&logo=academia&logoColor=white)](https://tops.tongji.edu.cn/)
   [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:2512164@tongji.edu.cn)
 - 🔭 Second-year Ph.D. student in the [TOPS Research Group](https://tops.tongji.edu.cn/) at [Tongji University](https://en.tongji.edu.cn/), advised by [Prof. Jie Sun](https://tops.tongji.edu.cn/info/1031/1921.htm).
-- 🔍 Research focuses on **Autonomous Driving Scenario Generation**, **Multi-Agent Traffic Simulation**, and **Closed-Loop Policy Testing**.
+- 🔍 Research focuses on **Autonomous Driving**, **Multi-Agent Traffic Simulation**, and **Closed-Loop Policy Testing**.
 - 🌐 Full publications, live demos & CV: **[nova-chen151.github.io](https://nova-chen151.github.io/)**.
 - 📧 Open to collaboration and discussion — feel free to reach out at `2512164@tongji.edu.cn`.
 
@@ -30,23 +30,9 @@
 ## Selected Publications
 
 * **`ICLR 2027`** *[Beyond Visual Realism: Benchmarking Generated Driving Scenarios as Policy Tests](https://nova-chen151.github.io/DriveAudit/)*<br/>
-  <a href="https://github.com/Nova-chen151/DriveAudit"><img height="18" src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
-  <a href="https://nova-chen151.github.io/DriveAudit/"><img height="18" src="https://img.shields.io/badge/Page-174B78?style=flat-square&logo=googlechrome&logoColor=white" alt="Project Page" /></a>
-  <a href="https://nova-chen151.github.io/Onsite3DSG-Benchmark.github.io/#leaderboard"><img height="18" src="https://img.shields.io/badge/Leaderboard-2563EB?style=flat-square&logo=codeforces&logoColor=white" alt="Leaderboard" /></a>
-
 * **`AAAI 2026`** *[Transferring Causal Driving Patterns for Generalizable Traffic Simulation with Diffusion-Based Distillation](https://ojs.aaai.org/index.php/AAAI/article/view/36970)*<br/>
-  <a href="https://ojs.aaai.org/index.php/AAAI/article/view/36970"><img height="18" src="https://img.shields.io/badge/Paper-3B82F6?style=flat-square&logo=googlescholar&logoColor=white" alt="Paper" /></a>
-  <a href="https://github.com/Nova-chen151/SIM-CDPT"><img height="18" src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
-  <a href="https://nova-chen151.github.io/simCDPT.github.io/"><img height="18" src="https://img.shields.io/badge/Page-174B78?style=flat-square&logo=googlechrome&logoColor=white" alt="Project Page" /></a>
-
 * **`Under Review`** *[From Realistic to Adversarial: Diverse Traffic Scenario Generation for End-to-End Autonomous Driving Testing](https://nova-chen151.github.io/VAST-Sim/)*<br/>
-  <a href="https://github.com/Nova-chen151/VAST-Sim"><img height="18" src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
-  <a href="https://nova-chen151.github.io/VAST-Sim/"><img height="18" src="https://img.shields.io/badge/Page-174B78?style=flat-square&logo=googlechrome&logoColor=white" alt="Project Page" /></a>
-
 * **`Under Review`** *[TrajBridge: Future-Constrained Conditional Flow Bridge for Multi-Agent Trajectory Reconstruction in Dense Traffic](https://github.com/Nova-chen151/TrajBridge)*<br/>
-  <a href="https://github.com/Nova-chen151/TrajBridge"><img height="18" src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
-
-> See all 11 publications & 3 patents on **[nova-chen151.github.io/#/publications](https://nova-chen151.github.io/#/publications)**.
 
 <!-- ==================== Projects & Benchmarks ==================== -->
 
