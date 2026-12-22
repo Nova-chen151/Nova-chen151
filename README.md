@@ -37,6 +37,7 @@
 ## Open-Source & Benchmarks
 
 * 🔥 *[PaperASTRA](https://github.com/Nova-chen151/PaperASTRA)* — Turn research papers into 1080p narrated scientific videos with source-linked claims.
+* 🧭 *[StarTok](https://github.com/Nova-chen151/StarTok)* — Turn your GitHub Stars into a self-updating, LLM-curated knowledge map with code-release tracking ([Showcase](https://github.com/Nova-chen151/StarTok/blob/main/examples/researchtok_showcase.md)).
 * 🏁 *[OnSite Autonomous Driving Challenges (2025–2027)](https://nova-chen151.github.io/#/projects)* — Official baselines, evaluation suites & leaderboards ([3D Benchmark](https://nova-chen151.github.io/Onsite3DSG-Benchmark.github.io/) · [UT2SG](https://github.com/Nova-chen151/Onsite_Data-driven_Baseline) · [VP-AutoTest](https://github.com/Nova-chen151/VP-AutoTest-BV-Controller)).
 * 📚 *[Tongji LaTeX Templates](https://github.com/Nova-chen151/Tongji-report-latex)* — Reusable academic templates for [Course Reports](https://github.com/Nova-chen151/Tongji-report-latex) & [Journal Cover Letters](https://github.com/Nova-chen151/Tongji-cover_letter-latex).
 
